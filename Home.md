@@ -13,7 +13,7 @@ Occurrence를 그래프로 표현할 때 Use-case
 | variable | containedBy | - | - | skip |
 | parameter \|\| function \|\| method |  | - | childOf | skip |
 | Object | - | extension | - | skip |
-| - |  | Object | recvBy |  |
-| Protocol | baseOf |  |  |  |
-| typealias |  |  |  |  |
+| - |  | Object | recvBy | skip  |
+| Protocol | baseOf | Object |  | B -> A edge |
+| typealias |  |  |  | X (relation없음) |
 | - | calledBy \|\|  containedBy |  |  | B -> A edge |
